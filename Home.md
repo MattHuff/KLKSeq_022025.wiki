@@ -8,6 +8,6 @@ Welcome to the KLKSeq_022025 wiki! This wiki serves as documentation of a recent
 6. Remove Doublets - [[ScDblFinder]]
 7. Find Markers - [[Presto]]
 8. Celltype Annotation - [[Manual Annotation]]
-9. Differential Gene Expression - [[DESeq2]]
+9. Differential Gene Expression - [[DESeq2]]/[[FindMarkers]]
 10. GO Analysis - [[EnrichR]]
 11. Pathway Analysis - [[MSigDBR]]
