@@ -335,6 +335,17 @@ DefaultAssay(h5_seurat_integrated) <- 'integrated'
 
 ```
 
+### Notes on Memory Usage
+
+The Integration steps for these analysis can take a long time to run, and the excess memory use can cause these steps to fail. If you run into these issues, run the following commands to increase the Heap size limit and to free unused memory:
+
+```
+## Increase Heap Size Limit
+mem.maxVSize(100000)
+## Free Memory
+gc()
+```
+
 ## Add Condition Information
 
 ```
